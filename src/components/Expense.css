@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: hsl(0, 6%, 90%);
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    /* height: 100vw; */
+    width: 90%;
+    max-width: 450px;
+    margin: 70px auto;
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    border-radius: 10px;
+    gap: 30px;
+}
+
+.balance-sec h3 {
+    font-size: 1.3rem;
+}
+
+.balance-sec h2 {
+    font-size: 2rem;
+}
+
+h1 {
+    letter-spacing: 1px;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.income-expense {
+    display: flex;
+    background: hsl(0, 0%, 98%);
+    padding: 10px;
+    box-shadow: 1px 1.5px 1.5px hsl(0, 3%, 30%),
+        -1px -1.5px 1.5px hsl(0, 3%, 30%);
+    border-radius: 5px;
+    border: none;
+
+
+}
+
+.income-expense>div {
+    flex: 1;
+    text-align: center;
+}
+
+.income-expense h4 {
+    font-size: 1.2rem;
+}
+
+.money {
+    margin-top: 3px;
+}
+
+.money.income {
+    color: hsl(120, 85%, 40%);
+}
+
+.money.expense {
+    color: hsl(0, 100%, 60%);
+}
+
+.history-sec {
+    margin-top: 20px;
+}
+
+.history-sec hr {
+    margin: 12px 0;
+}
+
+.history-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.history-sec h3 {
+    font-size: 1.5rem;
+}
+
+.history-list li {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 18px;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 550;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.15);
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.list li.plus {
+    border-right: 5px solid #2ecc71;
+}
+
+.list li.minus {
+    border-right: 5px solid #c0392b;
+}
+
+.plus {
+    border-right: 5px solid green;
+}
+
+.minus {
+    border-right: 5px solid red;
+}
+
+.new-transaction {
+    margin: 10px 0;
+}
+
+.new-transaction h2 {
+    margin-bottom: 8px;
+}
+
+.new-transaction hr {
+    margin-bottom: 12px;
+}
+
+hr {
+    height: 2px;
+    border: none;
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+.new {
+    margin: 18px 0;
+}
+
+.new-transaction label {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.new-transaction input {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    margin-bottom: 5px;
+    margin-top: -6px;
+    padding: 12px;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.15);
+    font-weight: 600;
+    font-size: 1.1rem;
+
+}
+
+
+.btn {
+    width: 100%;
+    background: hsl(247, 74%, 63%);
+    color: #fff;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: hsl(246, 63%, 57%);
+}
+
+.beginning {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.reset {
+    background-color: hsl(4, 90%, 58%);
+    color: hsl(0, 0%, 100%);
+    border: none;
+    padding: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+.reset:hover {
+    background-color: hsl(4, 90%, 45%);
+
+}
+
+@media (max-width: 576px){
+    .container{
+        width: 90%;
+        margin: 30px auto;
+        max-width: 300px;
+    }
+
+    .income-expense{
+        padding: 6px;
+        margin-bottom: -10px;
+    }
+
+    .history-sec{
+        margin-bottom: -8px;
+    }
+
+}
